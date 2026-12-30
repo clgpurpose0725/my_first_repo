@@ -1,0 +1,3 @@
+This is Feature A.
+
+I am learning Git branching and merging.
