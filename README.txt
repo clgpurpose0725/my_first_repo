@@ -10,3 +10,5 @@ This is my second change.
 This change will be kept unstaged.
 
 This change was made directly on the main branch.
+
+This text is added to practise Git revert.
